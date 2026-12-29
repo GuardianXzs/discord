@@ -1,4 +1,5 @@
 import discord 
+import os
 from discord.ext import commands
 #import socket
 import asyncio
@@ -1154,7 +1155,7 @@ async def order(interaction: discord.Interaction):
  
 
 try:
-    bot.run('MTQ0MzQ4ODc5MTg5MjQ1OTU3MA.GD-p6X.pWulrox9a455jC8Sch-gPrglAnVonRPkZBldJ4')
+    bot.run(os.getenv("TOKEN"))
 except socket.gaierror:
     print("Network error: no internet connection / or your internet connection is not stable / proxy settings are not configured properly")
 except Exception as e:
