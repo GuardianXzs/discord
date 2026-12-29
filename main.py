@@ -1,7 +1,7 @@
 import discord 
 import os
 from discord.ext import commands
-#import socket
+import socket
 import asyncio
  
 
